@@ -4,7 +4,7 @@
 
 # Hey, I'm Jeffrey 👋
 
-I'm an **Electrical and Computer Engineering student at the University of Washington**, pursuing a minor in **Computational Finance & Risk Management**. In my free time, I love to play the guitar, read (and reread) books by Haruki Murakami, and climb indoors! 
+I'm an **Electrical and Computer Engineering student at the University of Washington**, pursuing a minor in **Computational Finance & Risk Management**. In my free time, I love to play the guitar and read (and reread) books by Haruki Murakami. 
 
 ## 🔭 What I'm working on
 
